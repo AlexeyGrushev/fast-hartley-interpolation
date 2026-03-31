@@ -1,0 +1,55 @@
+# MATLAB temporary files
+*.asv
+*.m~
+*.mlx~
+*.fig
+*.mat
+*.mex*
+*.mlappinstall
+*.slxc
+*.slx.autosave
+*.mdl.autosave
+
+# MATLAB code generation files
+codegen/
+*.mexw32
+*.mexw64
+*.mexmaci64
+
+# Simulink cache and build files
+slprj/
+*_grt_rtw/
+*_ert_rtw/
+*.tlc
+*.log
+*.mk
+*.tmf
+
+# MATLAB app packaging
+*.mlpkginstall
+*.mlpkgproj
+
+# MATLAB project files
+*.prj
+*.proj
+
+# User-specific settings
+*.asv
+*.user.matlab
+*.SimulinkProject
+*.SimulinkCache
+*.SimulinkCodeGen
+*.SimulinkData
+
+# Backup and autosave files
+*.bak
+*.autosave
+
+# Other temporary files
+*.tmp
+*.log
+*.out
+*.err
+*.docx
+.DS_Store
+Thumbs.db
